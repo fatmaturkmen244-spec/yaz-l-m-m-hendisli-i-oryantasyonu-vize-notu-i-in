@@ -1,1 +1,2 @@
-# yaz-l-m-m-hendisli-i-oryantasyonu-vize-notu-i-in
+
+https://youtu.be/DCxEnKn0sAM
